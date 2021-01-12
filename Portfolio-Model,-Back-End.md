@@ -1,4 +1,4 @@
-## Portfolio Model
+## Portfolio Model, Back End
 The **Portfolio** model is an extremely loosely associated list of **PortfolioItems** that represent sections, each with one, or more, sub-items.
 
 ### PortfolioItems
