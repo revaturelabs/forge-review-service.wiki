@@ -1,4 +1,4 @@
-This project relies on several key annotations which allow Hibernate to persist Portfolios and relationships
+This project relies on several key annotations which allow Hibernate to persist Portfolios, the PortfolioItems superclass and all it's sub classes as well as subclass relationships with native sql and jpa repository
 
 | Provider | Annotation | Explanation|
 | ------ | ------ |------------------|
